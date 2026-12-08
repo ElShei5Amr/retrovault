@@ -1,0 +1,50 @@
+{
+  "name": "retrovault-arcade",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "cap:sync": "npm run build && npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/app": "^6.0.2",
+    "@capacitor/core": "^6.2.1",
+    "@capacitor/haptics": "^6.0.2",
+    "@capacitor/screen-orientation": "^6.0.3",
+    "@capacitor/status-bar": "^6.0.2",
+    "@fontsource/audiowide": "^5.3.1",
+    "@fontsource/baloo-2": "^5.3.1",
+    "@fontsource/bangers": "^5.3.1",
+    "@fontsource/bebas-neue": "^5.3.1",
+    "@fontsource/bungee": "^5.3.1",
+    "@fontsource/chewy": "^5.3.1",
+    "@fontsource/cinzel": "^5.3.1",
+    "@fontsource/fredoka": "^5.3.1",
+    "@fontsource/gochi-hand": "^5.3.1",
+    "@fontsource/kaushan-script": "^5.3.1",
+    "@fontsource/lilita-one": "^5.3.1",
+    "@fontsource/luckiest-guy": "^5.3.1",
+    "@fontsource/macondo": "^5.3.1",
+    "@fontsource/permanent-marker": "^5.3.1",
+    "@fontsource/press-start-2p": "^5.3.1",
+    "@fontsource/righteous": "^5.3.1",
+    "@fontsource/rye": "^5.3.1",
+    "@fontsource/shojumaru": "^5.3.1",
+    "@fontsource/silkscreen": "^5.3.1",
+    "@fontsource/sniglet": "^5.3.1",
+    "@fontsource/vt323": "^5.3.1",
+    "@types/three": "^0.187.0",
+    "matter-js": "^0.20.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^6.2.1",
+    "@capacitor/cli": "^6.2.1",
+    "@types/matter-js": "^0.19.6",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}

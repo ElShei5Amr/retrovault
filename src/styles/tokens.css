@@ -1,0 +1,101 @@
+/* RetroVault — arcade-cabinet UI tokens. Hard edges, flat colour, offset shadows. No blur, no glass. */
+:root {
+  --bg-root: #14121c;
+  --bg-elevated: #221e30;
+  --bg-card: #1c1928;
+  --bg-card-hover: #262238;
+  --ink: #000000;
+  --border-subtle: #3a3450;
+  --border-strong: #5a5278;
+  --text-primary: #f4f0ff;
+  --text-secondary: #b8b0d0;
+  --text-muted: #7a7298;
+  --accent-primary: #3cbcfc;
+  --accent-emerald: #58f878;
+  --accent-gold: #ffd83a;
+  --accent-rose: #ff5a6a;
+  --accent-red: #e83828;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --shadow-card: 4px 4px 0 #000000;
+  --font-ui: 'Cascadia Mono', 'Consolas', 'Menlo', 'Roboto Mono', 'Droid Sans Mono', 'Courier New', monospace;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--bg-root);
+  color: var(--text-primary);
+  font-family: var(--font-ui);
+  overscroll-behavior: none;
+  user-select: none;
+}
+
+#app {
+  width: 100%;
+  min-height: 100dvh;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+img.pix-text {
+  display: block;
+  image-rendering: pixelated;
+  max-width: 100%;
+  height: auto;
+}
+
+svg[shape-rendering='crispEdges'] {
+  image-rendering: pixelated;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Pixel display face for chrome: headings, chips, buttons, badges */
+:root {
+  --font-pixel: 'Press Start 2P', var(--font-ui);
+}
+
+.filter-chip,
+.hub-section-head h2,
+.game-play-pill,
+.game-wave-badge,
+.modal-wave-pill,
+.modal-primary-btn,
+.hub-modal h3,
+.hub-wave-pill {
+  font-family: var(--font-pixel);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
